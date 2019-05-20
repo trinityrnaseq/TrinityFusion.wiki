@@ -16,3 +16,17 @@ TrinityFusion has three execution modes:
 
 >TrinityFusion-UC has been found to be most generally useful for both fusion detection and exploring the assembled unmapped reads for potential transcripts of foreign origin, such as tumor viruses and microbes.
 
+## Installing TrinityFusion
+
+TrinityFusion can be downloaded from the [TrinityFusion Releases site](https://github.com/trinityrnaseq/TrinityFusion/releases).   Simply unpack the code and it's ready to use (no compilation necessary).
+
+There are, however, other software dependencies:
+
+* The [Trinity assembler](https://github.com/trinityrnaseq/trinityrnaseq/releases)
+* [GMAP version 2017-11-15](http://research-pub.gene.com/gmap/src/gmap-gsnap-2017-11-15.tar.gz)
+* [Bowtie2 aligner](https://sourceforge.net/projects/bowtie-bio/files/bowtie2/2.3.3.1/bowtie2-2.3.3.1-linux-x86_64.zip/download)
+
+Preferably, user our [TrinityFusion Docker Image](https://hub.docker.com/r/trinityctat/trinityfusion), which comes with everything it needs fully installed.  The Dockerfile is included in the TrinityFusion source distribution, for those curious to see the full installation routine for building the Docker image.
+
+## Running TrinityFusion
+
