@@ -8,11 +8,13 @@ TrinityFusion performs de novo transcriptome assembly from RNA-seq data using Tr
 
 TrinityFusion has three execution modes:
 
-* **TrinityFusion-D** uses all input reads for de novo assembly followed by fusion detection.
-
 * **TrinityFusion-C** uses only chimeric reads identified by the STAR aligner for de novo assembly and subsequent fusion detection.
 
 * **TrinityFusion-UC** uses both the chimeric reads and reads that do not map to the genome as per the STAR aligner for de novo reconstruction followed by fusion detection.
+
+* **TrinityFusion-D** uses all input reads for de novo assembly followed by fusion detection. 
+
+>Note, TrinityFusion-D is included for the sake of completeness, but **TrinityFusion-C and TrinityFusion-UC were found more impactful** and in most cases these alternative modes should be used.
 
 >TrinityFusion-UC has been found to be most generally useful for both fusion detection and exploring the assembled unmapped reads for potential transcripts of foreign origin, such as tumor viruses and microbes.
 
