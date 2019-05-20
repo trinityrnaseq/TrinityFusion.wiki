@@ -104,4 +104,12 @@ TrinityFusion usage is shown below:
 
 ```
 
+An example TrinityFusion command leveraging both the genome aligned bam file and the chimeric junctions file (TrinityFusion-UC mode of execution) would be:
+
+    %   TrinityFusion --left_fq reads_1.fq --right_fq reads_2.fq --chimeric_junctions Chimeric.out.junction --aligned_bam Aligned.bam --genome_lib_dir /path/to/CTAT_genome_lib/
+
+
+## TrinityFusion output
+
+under construction
 
