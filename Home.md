@@ -14,7 +14,7 @@ TrinityFusion has three execution modes:
 
 * **TrinityFusion-D** uses all input reads for de novo assembly followed by fusion detection. 
 
->TrinityFusion-UC has been found to be most generally useful for both fusion detection and exploring the assembled unmapped reads for potential transcripts of foreign origin, such as tumor viruses and microbes. Note, TrinityFusion-D is included for the sake of completeness, but **TrinityFusion-C and TrinityFusion-UC were found far more impactful** and in most cases these alternative modes should be used. In particular, 
+>TrinityFusion-UC has been found to be most generally useful for both fusion detection and exploring the assembled unmapped reads for potential transcripts of foreign origin, such as tumor viruses and microbes. Note, TrinityFusion-D is included for the sake of completeness, but **TrinityFusion-C and TrinityFusion-UC were found far more impactful** and in most cases these alternative modes should be used. 
 
 ## Installing TrinityFusion
 
@@ -26,7 +26,36 @@ There are, however, other software dependencies:
 * [GMAP version 2017-11-15](http://research-pub.gene.com/gmap/src/gmap-gsnap-2017-11-15.tar.gz)
 * [Bowtie2 aligner](https://sourceforge.net/projects/bowtie-bio/files/bowtie2/2.3.3.1/bowtie2-2.3.3.1-linux-x86_64.zip/download)
 
+Also, while TrinityFusion doesn't require the STAR aligner for execution, it requires the output of STAR as one of its inputs. So, be sure to [have the STAR aligner installed](https://github.com/alexdobin/STAR/releases) too.
+
 Preferably, user our [TrinityFusion Docker Image](https://hub.docker.com/r/trinityctat/trinityfusion), which comes with everything it needs fully installed.  The Dockerfile is included in the TrinityFusion source distribution, for those curious to see the full installation routine for building the Docker image.
 
 ## Running TrinityFusion
+
+Actually, before running TrinityFusion, you'll first need to run STAR in order to define the chimeric and unmapped reads:
+
+```
+ STAR --genomeDir ${star_index_dir} \                                                                                     
+      --readFilesIn ${left_fq_filename} ${right_fq_filename} \                                                                      
+      --twopassMode Basic \                                                                                                      
+      --outReadsUnmapped None \                                                                                                  
+      --chimSegmentMin 12 \                                                                                                    
+      --chimJunctionOverhangMin 12 \                                                                                           
+      --alignSJDBoverhangMin 10 \                                                                                              
+      --alignMatesGapMax 100000 \                                                                                             
+      --alignIntronMax 100000 \                                                                                                
+      --chimSegmentReadGapMax 3 \                                                                                    
+      --alignSJstitchMismatchNmax 5 -1 5 5 \
+      --runThreadN ${THREAD_COUNT} \                                                                                                           
+      --outSAMstrandField intronMotif \
+      --outSAMunmapped Within \
+      --outSAMtype BAM Unsorted \
+      --outSAMattrRGline ID:GRPundef \
+      --chimMultimapScoreRange 10 \
+      --chimMultimapNmax 10 \
+      --chimNonchimScoreDropMin 10 \
+      --peOverlapNbasesMin 12 \
+      --peOverlapMMp 0.1 \
+      --chimOutJunctionFormat 1 # required as of STAR v2.6.1
+```
 
