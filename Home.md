@@ -14,9 +14,7 @@ TrinityFusion has three execution modes:
 
 * **TrinityFusion-D** uses all input reads for de novo assembly followed by fusion detection. 
 
->Note, TrinityFusion-D is included for the sake of completeness, but **TrinityFusion-C and TrinityFusion-UC were found more impactful** and in most cases these alternative modes should be used.
-
->TrinityFusion-UC has been found to be most generally useful for both fusion detection and exploring the assembled unmapped reads for potential transcripts of foreign origin, such as tumor viruses and microbes.
+>TrinityFusion-UC has been found to be most generally useful for both fusion detection and exploring the assembled unmapped reads for potential transcripts of foreign origin, such as tumor viruses and microbes. Note, TrinityFusion-D is included for the sake of completeness, but **TrinityFusion-C and TrinityFusion-UC were found far more impactful** and in most cases these alternative modes should be used. In particular, 
 
 ## Installing TrinityFusion
 
