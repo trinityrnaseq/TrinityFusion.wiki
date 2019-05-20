@@ -59,3 +59,49 @@ Actually, before running TrinityFusion, you'll first need to run STAR in order t
       --chimOutJunctionFormat 1 # required as of STAR v2.6.1
 ```
 
+After running STAR, you'll have access to the STAR 'Chimeric.out.junction' and 'Alignment.bam' files.  These can be used as input to TrinityFusion.
+
+TrinityFusion usage is shown below:
+
+```
+   %    ./TrinityFusion
+
+
+################################################################
+#
+#  Required:
+#
+#  --left_fq <string>    reads_1.fq
+#
+#  --right_fq <string>   reads_2.fq
+#
+#  (If just given the reads, runs Trinity de novo assembly first on all reads)
+#
+#  --output_dir STR_OUT_DIR          output directory
+#
+# Alternative TrinityFusion modes, using STAR outputs
+#
+#  --chimeric_junctions <string>  STAR Chimeric.out.junction file
+#                        
+#  (if given the chimeric junctions file, restricts to the chimeric junction reads alone)
+#
+#  --aligned_bam <string>         STAR aligned bam file
+#
+#  (if given the aligned_bam & the chimeric junctions), assembles the unmapped and chimeric reads, not all reads).
+#                        
+#
+# Optional:
+#
+#  --genome_lib_dir <string>  directory for CTAT genome lib  (or use env var $CTAT_GENOME_LIB
+#                                      current setting: (/Users/bhaas/DB/CTAT_GENOME_LIB/GRCh37_v19_CTAT_lib_Feb092018/ctat_genome_lib_build_dir)
+#  --CPU <int>                     :number threads (default 4)
+#
+#  --show_full_usage_info     flag, shows all options available.
+#
+#  --version                   show TrinityFusion version info: 0.3.0
+#
+################################################################
+
+```
+
+
