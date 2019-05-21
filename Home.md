@@ -41,7 +41,7 @@ TrinityFusion has the following software dependencies:
 
 Also, while TrinityFusion doesn't require the STAR aligner for execution, it requires the output of STAR as one of its inputs. So, be sure to [have the STAR aligner installed](https://github.com/alexdobin/STAR/releases) too.
 
-Preferably, user our [TrinityFusion Docker Image](https://hub.docker.com/r/trinityctat/trinityfusion), which comes with everything it needs fully installed.  The Dockerfile is included in the TrinityFusion source distribution, for those curious to see the full installation routine for building the Docker image.
+Preferably, user our [TrinityFusion Docker Image](https://hub.docker.com/r/trinityctat/trinityfusion), which comes with everything it needs fully installed.  The [Dockerfile](https://github.com/trinityrnaseq/TrinityFusion/blob/master/Docker/Dockerfile) is included in the TrinityFusion source distribution, for those curious to see the full installation routine for building the Docker image.
 
 
 ## Running TrinityFusion
