@@ -125,3 +125,7 @@ RPS6KB1--SNF8   21      22      TRINITY_DN7_c0_g1_i1    195-194 RPS6KB1 chr17:57
 
 >A preliminary fusion report will also be included.  The final fusions are the subset of the preliminary fusions that match perfectly with reference gene exon annotations at the fusion junction breakpoint.
 
+
+In addition to the fusion report, you will have access to a Trinity.fasta file containing the de novo assembled transcripts. This can be used for further downstream analyses, such as exploring potential foreign transcripts (eg. tumor viruses, microbes, etc.)
+
+
