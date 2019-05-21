@@ -147,4 +147,11 @@ RPS6KB1--SNF8   21      22      TRINITY_DN7_c0_g1_i1    195-194 RPS6KB1 chr17:57
 
 In addition to the fusion report, you will have access to a Trinity.fasta file containing the de novo assembled transcripts. This can be used for further downstream analyses, such as exploring potential foreign transcripts (eg. tumor viruses, microbes, etc.)
 
+## Example data
+
+[Example data](https://github.com/trinityrnaseq/TrinityFusion/tree/master/example) are available for exploring the different execution modes of TrinityFusion.
+
+## Questions, comments, etc?
+
+Contact us via our google group: <https://groups.google.com/forum/#!forum/trinity_ctat_users>
 
