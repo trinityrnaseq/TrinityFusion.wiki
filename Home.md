@@ -111,5 +111,17 @@ An example TrinityFusion command leveraging both the genome aligned bam file and
 
 ## TrinityFusion output
 
-under construction
+TrinityFusion will generate a tab-delimited output file: TrinityFusion-*.fusion_predictions.tsv formatted like so:
+
+```
+#FusionName     JunctionReadCount       SpanningFragCount       trans_acc       trans_brkpt     LeftGene        LeftBreakpoint  RightGene       RightBreakpoint SpliceType      annots
+TATDN1--GSDMB   144     3       TRINITY_DN0_c0_g1_i4    61-62   TATDN1  chr8:125551266  GSDMB   chr17:38066177  ONLY_REF_SPLICE ["CCLE","Klijn_CellLines","FA_CancerSupp","ChimerPub","INTERCHROMOSOMAL[chr8--chr17]"]
+TATDN1--GSDMB   110     4       TRINITY_DN0_c0_g1_i1    61-62   TATDN1  chr8:125551266  GSDMB   chr17:38066177  ONLY_REF_SPLICE ["CCLE","Klijn_CellLines","FA_CancerSupp","ChimerPub","INTERCHROMOSOMAL[chr8--chr17]"]
+ACACA--STAC2    34      24      TRINITY_DN4_c0_g1_i1    230-231 ACACA   chr17:35479453  STAC2   chr17:37374426  ONLY_REF_SPLICE ["ChimerSeq","CCLE","Klijn_CellLines","FA_CancerSupp","INTRACHROMOSOMAL[chr17:1.60Mb]"]
+THRA--AC090627.1        34      1       TRINITY_DN1_c0_g1_i3    229-230 THRA    chr17:38243106  AC090627.1      chr17:46371709  ONLY_REF_SPLICE ["CCLE","FA_CancerSupp","INTRACHROMOSOMAL[chr17:8.12Mb]"]
+BCAS4--BCAS3    13      77      TRINITY_DN15_c0_g1_i1   253-252 BCAS4   chr20:49411710  BCAS3   chr17:59445688  ONLY_REF_SPLICE ["ChimerPub","ChimerSeq","chimerdb_pubmed","CCLE","FA_CancerSupp","INTERCHROMOSOMAL[chr20--chr17]"]
+RPS6KB1--SNF8   21      22      TRINITY_DN7_c0_g1_i1    195-194 RPS6KB1 chr17:57970686  SNF8    chr17:47021337  ONLY_REF_SPLICE ["Klijn_CellLines","FA_CancerSupp","ChimerSeq","CCLE","INTRACHROMOSOMAL[chr17:10.95Mb]"]
+```
+
+>A preliminary fusion report will also be included.  The final fusions are the subset of the preliminary fusions that match perfectly with reference gene exon annotations at the fusion junction breakpoint.
 
