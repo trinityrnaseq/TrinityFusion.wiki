@@ -20,7 +20,20 @@ TrinityFusion has three execution modes:
 
 TrinityFusion can be downloaded from the [TrinityFusion Releases site](https://github.com/trinityrnaseq/TrinityFusion/releases).   Simply unpack the code and it's ready to use (no compilation necessary).
 
-There are, however, other software dependencies:
+#### TrinityFusion Data dependencies
+
+TrinityFusion is part of the [Trinity Cancer Transcriptome Analysis Toolkit (CTAT)](https://github.com/NCIP/Trinity_CTAT/wiki), and as such, also leverages the CTAT Genome Library (as also used by [STAR-Fusion](https://github.com/STAR-Fusion/STAR-Fusion/wiki) and [FusionInspector](https://github.com/FusionInspector/FusionInspector/wiki).   We provide several alternative resources for human fusion transcript detection depending on whether you want to use GRCh37 or GRCh38 reference human genomes and corresponding Gencode annotation sets. Options are available here: https://data.broadinstitute.org/Trinity/CTAT_RESOURCE_LIB/, so choose one, and below we refer to it as 'CTAT_resource_lib.tar.gz'. The 'plug-n-play' libs are that... just download, unpack it (tar -zxvf filename.tar.gz). If you need to build a genome lib from the provided source data, see our companion [CTAT Genome Lib Builder software and documentation](https://github.com/NCIP/ctat-genome-lib-builder/wiki).
+
+>If you already have a fully functioning version of STAR-Fusion installed, then you do not need to install any additional data resources. You're almost ready to hit the ground running with TrinityFusion.
+
+After ensuring you have the GMAP software installed (see below), you must configure your CTAT Genome Lib for use with GMAP.  From within the CTAT Genome Lib ctat_genome_lib_build_dir/, run the following to prep the genome for use with GMAP:
+
+    % gmap_build -D . -d ref_genome.fa.gmap -k 13 ref_genome.fa
+
+
+#### TrinityFusion software dependencies
+
+TrinityFusion has the following software dependencies:
 
 * The [Trinity assembler](https://github.com/trinityrnaseq/trinityrnaseq/releases)
 * [GMAP version 2017-11-15](http://research-pub.gene.com/gmap/src/gmap-gsnap-2017-11-15.tar.gz)
@@ -29,6 +42,7 @@ There are, however, other software dependencies:
 Also, while TrinityFusion doesn't require the STAR aligner for execution, it requires the output of STAR as one of its inputs. So, be sure to [have the STAR aligner installed](https://github.com/alexdobin/STAR/releases) too.
 
 Preferably, user our [TrinityFusion Docker Image](https://hub.docker.com/r/trinityctat/trinityfusion), which comes with everything it needs fully installed.  The Dockerfile is included in the TrinityFusion source distribution, for those curious to see the full installation routine for building the Docker image.
+
 
 ## Running TrinityFusion
 
