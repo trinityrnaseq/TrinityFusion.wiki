@@ -18,7 +18,8 @@ TrinityFusion has three execution modes:
 
 ## Installing TrinityFusion
 
-TrinityFusion can be downloaded from the [TrinityFusion Releases site](https://github.com/trinityrnaseq/TrinityFusion/releases).   Simply unpack the code and it's ready to use (no compilation necessary).
+TrinityFusion can be downloaded from the [TrinityFusion Releases site](https://github.com/trinityrnaseq/TrinityFusion/releases).   Simply unpack the code and it's ready to use (no compilation necessary). TrinityFusion does have several software dependencies, however, such as Trinity (see below).  It's easiest to use our Docker or Singularity images to hit the ground running.
+
 
 #### TrinityFusion Data dependencies
 
@@ -33,7 +34,7 @@ After ensuring you have the GMAP software installed (see below), you must config
 
 #### TrinityFusion software dependencies
 
-TrinityFusion has the following software dependencies:
+If you can use our [Docker or Singularity](TrinityFusion-Docker-or-Singularity) images, they come with everything needed.  Otherwise, please ensure the following software are installed for use with TrinityFusion:
 
 * The [Trinity assembler](https://github.com/trinityrnaseq/trinityrnaseq/releases)
 * [GMAP version 2017-11-15](http://research-pub.gene.com/gmap/src/gmap-gsnap-2017-11-15.tar.gz)
