@@ -26,7 +26,7 @@ Run TrinityFusion like so (eg. as shown where with a very small test data set):
 ```
 
 <a name='trinity_singularity'></a>
-# Running Trinity Using Singularity
+# Running TrinityFusion Using Singularity
 
 <img src="https://sylabs.io/assets/images/logos/singularity.png" width=200 >
 
