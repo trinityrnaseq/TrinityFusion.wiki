@@ -152,6 +152,11 @@ In addition to the fusion report, you will have access to a Trinity.fasta file c
 
 [Example data](https://github.com/trinityrnaseq/TrinityFusion/tree/master/example) are available for exploring the different execution modes of TrinityFusion.
 
+## Referencing TrinityFusion
+
+Accuracy assessment of fusion transcript detection via read-mapping and de novo fusion transcript assembly-based methods.   Haas, Brian J.; Dobin, Alexander; Li, Bo; Stransky, Nicolas; Pochet, Nathalie; Regev, Aviv; Genome Biology; 2013 [https://genomebiology.biomedcentral.com/articles/10.1186/s13059-019-1842-9](https://genomebiology.biomedcentral.com/articles/10.1186/s13059-019-1842-9)
+
+
 ## Questions, comments, etc?
 
 Contact us via our google group: <https://groups.google.com/forum/#!forum/trinity_ctat_users>
