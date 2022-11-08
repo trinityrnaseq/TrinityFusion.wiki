@@ -1,6 +1,6 @@
 # Run TrinityFusion Using Docker or Singularity
 
-<img src="https://s3.amazonaws.com/media-p.slid.es/uploads/602799/images/3238125/moby.svg" width=500 />
+<img src="https://raw.githubusercontent.com/wiki/trinityrnaseq/trinityrnaseq/images/docker_logo.svg" width=500 />
 
 If you have [Docker](https://www.docker.com/) installed, you can pull [our image from DockerHub](https://hub.docker.com/r/trinityctat/trinityfusion), which contains Trinity and all software used for downstream analyses supported within the larger Trinity framework.
 
@@ -28,9 +28,9 @@ Run TrinityFusion like so (eg. as shown where with a very small test data set):
 <a name='trinity_singularity'></a>
 # Running TrinityFusion Using Singularity
 
-<img src="https://sylabs.io/assets/images/logos/singularity.png" width=200 >
+<img src="https://raw.githubusercontent.com/wiki/trinityrnaseq/trinityrnaseq/images/singularity_logo.png" width=200 >
 
-Singularity is easier and safer to use than Docker, and is our preferred method for running TrinityFusion. All modern releases of TrinityFusion have a Singularity image (.simg) offered for download from the [release site](https://github.com/trinityrnaseq/TrinityFusion/releases).  If you have [Singularity](https://sylabs.io/docs/) installed and the .simg file downloaded, you can run Trinity like so:
+Singularity is easier and safer to use than Docker, and is our preferred method for running TrinityFusion. All modern releases of TrinityFusion have a Singularity image (.simg) offered for download from the [CTAT Singularity download site](https://data.broadinstitute.org/Trinity/CTAT_SINGULARITY/TrinityFusion/).  If you have [Singularity](https://sylabs.io/docs/) installed and the .simg file downloaded, you can run Trinity like so:
 
 ```
 
