@@ -2,9 +2,11 @@
 
 TrinityFusion leverages chimeric and unmapped reads to assemble fusion transcripts and transcripts of likely foreign origin (microbes and viruses), as a way of facilitating analysis of cancer transcriptomes.
 
-TrinityFusion performs de novo transcriptome assembly from RNA-seq data using Trinity, and uses GMAP to identify candidate fusion transcripts.  Bowtie2 is finally used to capture the reads that support the fusion, and fusion candidates are filtered according to evidence support and characteristics of the fusion gene partners. An overview of the process is illustrated below:
+TrinityFusion performs de novo transcriptome assembly from RNA-seq data using Trinity, and uses [CTAT-LR-fusion](https://github.com/TrinityCTAT/CTAT-LR-fusion) to identify candidate fusion transcripts.  An overview of the process is illustrated below:
 
 <img src="images/TrinityFusion_overview.png" width=600 />
+
+>Note, as of release v0.4.0, CTAT-LR-fusion (which leverages minimap2) replaces the GMAP-fusion module.
 
 TrinityFusion has three execution modes:
 
